@@ -1,18 +1,33 @@
 # -----------------------------------------
-# REQUIRED VALUES 
+# REQUIRED VALUES
 # -----------------------------------------
 
 # Product Context Variables
-product_name              = "terraform"
-product_name_short        = "tf"
-product_environment       = "stage"
+product_name              = "pcampus"
+product_name_short        = "pcampus"
+product_environment       = "staging"
 product_environment_short = "stage"
-product_asset_id          = -1
+product_asset_id          = "10694"
 product_context           = "standard"
-product_criticality       = "Non-Critical"
-product_data_class        = "nonlevel4"
-product_hosted_by         = "Not-Defined"
-product_app_repo          = "not-defined"
+product_criticality       = "non-critical"
+product_data_class        = "level4"
+product_hosted_by         = "devops-apt6"
+
+# Only used for IAM Generator Module and tagging resources.
+product_app_repo          = "harvard-huit/hcdo-hds-platform-pcampus-tf-aws"
+route53_hosted_zone_id    = "examplehostedzoneid1234"
+
+# Supported AWS Modules for IAM Role generation: ec2, kms, rds, route53, sg, loadbalancer
+# Example: modules = ["ec2", "rds", "kms"]
 modules                   = []
 
-shared_values_prefix = "SharedValues-cloudhacks-dev"
+terraform_state_bucket = "hds-prod-standard-terraform-state-bucket"
+
+shared_values_prefix = "SharedValues-hds-prod"
+
+
+# ------------------------------------------------------------------------------------------------------------------------------------------
+# Add infrastructure tier variables
+# The Reference Architecture can be found here: https://github.com/harvard-huit/hcdo-cto-reference-architecture-app-tf-aws
+#-------------------------------------------------------------------------------------------------------------------------------------------
+
